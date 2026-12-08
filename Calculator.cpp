@@ -15,6 +15,7 @@ Calculator::Calculator(QWidget *parent): QMainWindow(parent)
     line->setReadOnly(1);
     grid->addWidget(line, 0, 0, 1, 3);
 
+    operations.reserve(6);
     operations.push_back(new Equal());
     operations.push_back(new Addition());
     operations.push_back(new Substraction());
